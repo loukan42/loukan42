@@ -13,17 +13,11 @@ Sur [YouTube](https://www.youtube.com/@louhusson), je montre comment j’utilise
 | **[OpenGuildKit](https://github.com/Sandbox-podcast/OpenGuildKit)** | Un harnais d’entreprise pour donner aux agents IA les règles d’un projet, les bons outils et des étapes de validation. |
 | **[Chaosfolk](https://github.com/loukan42/chaosfolk)** | Des utilisateurs simulés explorent une application web. Les traces navigateur permettent de rejouer ce qui s’est passé. |
 
-**À lire dans le code :** [sortir d’un onboarding bloqué sans tout réinstaller](https://github.com/Sandbox-podcast/OpenGuildKit/pull/739) · [reprendre une première tâche interrompue](https://github.com/Sandbox-podcast/OpenGuildKit/pull/747).
-
 En 2014, j’ai aussi écrit quatre numéros de *Community Round-up* pour le blog officiel de React avec Christopher Chedeau : [#20](https://legacy.reactjs.org/blog/2014/07/28/community-roundup-20.html), [#21](https://legacy.reactjs.org/blog/2014/08/03/community-roundup-21.html), [#22](https://legacy.reactjs.org/blog/2014/09/12/community-round-up-22.html) et [#23](https://legacy.reactjs.org/blog/2014/10/17/community-round-up-23.html).
 
 ## Activité GitHub
 
 [![Courbe mensuelle des pull requests publiques ouvertes et fusionnées par loukan42 sur les six derniers mois](./assets/pr-activity.svg)](https://github.com/search?q=author%3Aloukan42+is%3Apr+is%3Apublic&type=pullrequests)
-
-**296 PR publiques ouvertes · 276 fusionnées**, de juillet au 14 décembre 2026 (décembre partiel). Les PR ouvertes sont comptées au mois de création, les PR fusionnées au mois du merge.
-
-[Toutes mes PR publiques](https://github.com/search?q=author%3Aloukan42+is%3Apr+is%3Apublic&type=pullrequests) · [PR fusionnées](https://github.com/search?q=author%3Aloukan42+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests) · [Calendrier GitHub](https://github.com/loukan42#contributions-calendar-heading)
 
 ## Parcours
 
