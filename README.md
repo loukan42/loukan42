@@ -1,104 +1,58 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Lou Husson, Product Manager : SaaS B2B, APIs et IA" width="100%">
+<img src="./assets/banner.svg" alt="Lou Husson · Technical Product Manager · SaaS B2B, API et agents IA" width="100%">
 
-  <p>
-    <a href="https://www.linkedin.com/in/louhusson/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-louhusson-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-    <a href="https://x.com/loukan42"><img alt="X" src="https://img.shields.io/badge/X-@loukan42-111827?style=flat-square&logo=x&logoColor=white"></a>
-    <img alt="Localisation" src="https://img.shields.io/badge/Montpellier-France-334155?style=flat-square">
-  </p>
-</div>
+[Portfolio](https://louhusson.com) · [LinkedIn](https://www.linkedin.com/in/louhusson/) · [YouTube](https://www.youtube.com/@louhusson)
 
-## À propos
+Je suis **Technical Product Manager chez FASST**. Je travaille sur des produits SaaS et des API pour l’assurance, notamment sur les parcours de vente et les outils qui permettent aux équipes de les livrer. J’ai commencé comme développeur en C et C++ et je construis toujours des prototypes pour tester mes idées.
 
-Je pilote aujourd'hui des produits SaaS B2B et des APIs dans l'assurance chez [FASST](https://fasst.io),
-à l'interface du produit, de l'engineering et de l'enablement.
+Sur [YouTube](https://www.youtube.com/@louhusson), je montre comment j’utilise l’IA dans mon travail de PM : du cadrage et de la maquette jusqu’à la démo, avec les essais qui n’ont pas marché aussi.
 
-Diplômé d'Epitech en 2015, j'ai cofondé dès la sortie d'école une plateforme de télé-échographie
-pédiatrique, puis accompagné startups, éditeurs SaaS et grands comptes sur des produits complexes :
-applications mobiles, plateformes, APIs, back-offices, de la discovery à l'adoption.
+## Open source
 
-J'ai commencé par l'ingénierie : C et C++ bas niveau, avec des projets complets comme un Wolfenstein 3D et
-un Bomberman. Le marketing, la data et le business sont venus ensuite. Je sais donc ce que coûte une
-décision produit côté dev, et je continue à construire mes propres produits.
+| Projet | À quoi il sert |
+| :-- | :-- |
+| **[OpenGuildKit](https://github.com/Sandbox-podcast/OpenGuildKit)** | Un harnais d’entreprise pour donner aux agents IA les règles d’un projet, les bons outils et des étapes de validation. |
+| **[Chaosfolk](https://github.com/loukan42/chaosfolk)** | Des utilisateurs simulés explorent une application web. Les traces navigateur permettent de rejouer ce qui s’est passé. |
+
+**À lire dans le code :** [sortir d’un onboarding bloqué sans tout réinstaller](https://github.com/Sandbox-podcast/OpenGuildKit/pull/739) · [reprendre une première tâche interrompue](https://github.com/Sandbox-podcast/OpenGuildKit/pull/747).
+
+En 2014, j’ai aussi écrit quatre numéros de *Community Round-up* pour le blog officiel de React avec Christopher Chedeau : [#20](https://legacy.reactjs.org/blog/2014/07/28/community-roundup-20.html), [#21](https://legacy.reactjs.org/blog/2014/08/03/community-roundup-21.html), [#22](https://legacy.reactjs.org/blog/2014/09/12/community-round-up-22.html) et [#23](https://legacy.reactjs.org/blog/2014/10/17/community-round-up-23.html).
+
+## Activité GitHub
+
+[![Courbe mensuelle des pull requests publiques ouvertes et fusionnées par loukan42 sur les six derniers mois](./assets/pr-activity.svg)](https://github.com/search?q=author%3Aloukan42+is%3Apr+is%3Apublic&type=pullrequests)
+
+**296 PR publiques ouvertes · 276 fusionnées**, de juillet au 14 décembre 2026 (décembre partiel). Les PR ouvertes sont comptées au mois de création, les PR fusionnées au mois du merge.
+
+[Toutes mes PR publiques](https://github.com/search?q=author%3Aloukan42+is%3Apr+is%3Apublic&type=pullrequests) · [PR fusionnées](https://github.com/search?q=author%3Aloukan42+is%3Apr+is%3Apublic+is%3Amerged&type=pullrequests) · [Calendrier GitHub](https://github.com/loukan42#contributions-calendar-heading)
 
 ## Parcours
 
-| Période | Rôle | Organisation | Ce que j'y ai fait |
-| --- | --- | --- | --- |
-| 2023 à aujourd'hui | Product Manager | [FASST](https://fasst.io) | Produits SaaS B2B et APIs dans l'assurance. Usage de l'IA pour prototyper et accélérer l'alignement, l'avant-vente et l'adoption. |
-| 2020 à 2023 | Product Builder, indépendant | [Partner IT Group](https://hcinnovation.fr/) | Développement et gestion de projet pour Enedis, Carex et GoCLECD. |
-| 2020 à 2021 | Product Manager | [Enedis](https://www.enedis.fr/) | Industrialisation de l'innovation produit par le Design Thinking. |
-| 2020 | Product Builder | [map & match](https://mapandmatch.com/) | |
-| 2019 à 2020 | Product Builder | [Netheos](https://www.namirial.com/fr/) | Solutions de KYC et de signature électronique. |
-| 2017 à 2018 | Product Manager | You2You, devenu Yper | Partenariat avec DHL Express et offre last mile à 97 % de livraisons réussies. |
-| 2013 à 2017 | Fondateur | [Bress Healthcare](https://www.maddyness.com/2016/03/15/bress-healthcare-e-sante/) | Plateforme de télé-échographie pédiatrique Echoes avec La Chaîne de l'Espoir : 6 pays, plus de 450 téléconsultations la première année. |
-| 2014 à 2017 | Europe Manager | [while42](https://www.comite-officiel.org/while42.html) | Réseau français d'ingénieurs, French Tech Engineers Network. |
-| 2014 à 2015 | Rédacteur technique | [React](https://fr.react.dev/) | Rédaction « Community Round-up » sur le [blog officiel de React](#contributions-open-source) avec Christopher Chedeau. |
+| Période | Organisation | Ce que j’ai fait |
+| :-- | :-- | :-- |
+| Depuis 2023 | **[FASST](https://fasst.io)** · Product Management | Produits SaaS B2B et API dans l’assurance. Aujourd’hui, je travaille sur l’OIP et les services numériques. |
+| 2020–2023 | **[Partner IT Group](https://hcinnovation.fr/)** · Product Builder indépendant | Développement et gestion de projet pour Enedis, Carex et GoCLECD. |
+| 2020–2021 | **[Enedis](https://www.enedis.fr/)** · Product Manager | Mise en place d’une démarche d’innovation produit par le Design Thinking. |
+| 2020 | **[map & match](https://mapandmatch.com/)** · Product Builder | |
+| 2019–2020 | **[Netheos](https://www.namirial.com/fr/)** · Product Builder | Vérification d’identité et signature électronique. |
+| 2017–2018 | **You2You (devenu Yper)** · Product Manager | Partenariat DHL Express et offre du dernier kilomètre : 97 % de livraisons réussies. |
+| 2013–2017 | **[Bress Healthcare](https://www.maddyness.com/2016/03/15/bress-healthcare-e-sante/)** · Cofondateur | Echoes, plateforme de télé-échographie pédiatrique avec La Chaîne de l’Espoir : six pays et plus de 450 téléconsultations la première année. |
+| 2014–2017 | **[while42](https://www.comite-officiel.org/while42.html)** · Europe Manager | Animation d’un réseau d’ingénieurs français. |
+| 2014–2015 | **[React](https://react.dev/)** · Rédacteur technique | Quatre éditions du *Community Round-up* sur le blog officiel. |
 
-Formation : [Epitech](https://www.epitech.eu/), European Institute of Technology, promotion 2015.
+**Formation :** [Epitech](https://www.epitech.eu/), promotion 2015.  
+**Pratique :** discovery, priorisation, prototypage, delivery et adoption · C/C++, TypeScript, React, Next.js et Playwright.
 
-## Produits que je construis
+## Mes autres projets
 
-Cinq produits en ligne : éducation, finance des enfants, civic tech et jeux. Depuis un an, je pratique le
-vibe coding pour passer vite de l'idée à un produit en ligne. En interne, j'ai aussi
-créé une trentaine d'applications et de démonstrateurs (maquettes, POC, réservation de salles,
-catalogues produit, roadmaps, plateformes de démo).
+- **[Héros de la classe](https://herosdelaclasse.com/)** : des histoires à choix pour réviser le programme du CP au CM2.
+- **[Okodukai](https://okodukai.fr/)** : une tirelire virtuelle pour apprendre à choisir entre dépenser et épargner, sans argent réel.
+- **[MindOdyssey](https://loukan42.github.io/MindOdyssey-public/)** : un jeu d’aventure pour explorer dix époques de l’Histoire.
+- **[Politiquizz](https://comprendrelapolitique.vercel.app)** : un quiz qui confronte tes opinions aux votes et aux programmes politiques, à partir de données publiques.
+- **[Not My Fault](https://not-my-fault.vercel.app)** : un jeu coopératif où chaque joueur n’a qu’une partie des informations pour résoudre une crise.
 
-| Produit | Pitch | Public |
-| --- | --- | --- |
-| [Héros de la classe](https://herosdelaclasse.com/) | Le livre dont tu es le héros qui fait réviser le programme du CP au CM2. L'enfant fait ses choix, l'histoire avance et les notions s'apprennent sans qu'il s'en rende compte. Profils, progression sauvegardée et cartes à collectionner donnent envie de revenir chaque jour. | Enfants de 6 à 11 ans |
-| [Okodukai](https://okodukai.fr/) | Une tirelire virtuelle pour apprendre à gérer son argent en jouant. L'enfant gagne, choisit, dépense, économise, attend, puis découvre l'investissement. Les parents gardent la main. Pas une banque, aucun paiement réel. | Enfants de 8 à 12 ans |
-| [Politiquizz](https://comprendrelapolitique.vercel.app) | Ce que font réellement les responsables politiques français, d'après les données publiques officielles. Un quiz compare tes opinions à leurs votes à l'Assemblée nationale et à leurs programmes. | Citoyens |
-| [MindOdyssey](https://loukan42.github.io/MindOdyssey-public/) | Dix mondes, de la Préhistoire à 2026. L'enfant accomplit des missions, débloque les grandes époques de l'Histoire et fait grandir son village. 60 missions sourcées, ni compte enfant, ni classement, ni traceur. | Enfants de 7 à 12 ans |
-| [Not My Fault](https://not-my-fault.vercel.app) | Une crise, un compte à rebours, 2 à 5 joueurs. Chacun reçoit une partie des informations : il faut parler, recouper les indices et s'en sortir avant la fin. En vocal, dans le navigateur, sans compte ni installation. | Groupes de joueurs |
+<details>
+<summary>In English</summary>
 
-## Ce que mes produits ont en commun
+I’m a Technical Product Manager at FASST, working on B2B SaaS, APIs and insurance sales journeys. I started in software engineering, co-founded a pediatric tele-ultrasound platform, and now contribute to OpenGuildKit and Chaosfolk. I share experiments with AI and product management on [YouTube](https://www.youtube.com/@louhusson).
 
-Pour Okodukai, j'ai écrit ce que le produit ne fera jamais avant de coder : pas de classement entre
-enfants, pas de streak punitive, pas de monnaie réelle. MindOdyssey n'a ni compte enfant ni traceur. Dans
-Not My Fault, le serveur décide de tout ce qui compte et chaque navigateur ne reçoit que la vue de son
-joueur.
-
-## Compétences
-
-- Produit : discovery, vision et roadmap, spécifications, priorisation, delivery, adoption, Design Thinking.
-- Domaines : assurance, SaaS B2B, APIs, KYC et signature électronique, e-santé, logistique du dernier kilomètre.
-- Technique : C, C++, TypeScript, React, Next.js, Zod, Playwright, Vercel.
-- IA : prototypage avec Claude Code et Lovable, cas d'usage de l'IA dans l'assurance santé et prévoyance.
-
-## Contributions open source
-
-En 2014, j'ai rédigé quatre numéros des « Community Round-up » du blog officiel de [React](https://react.dev),
-avec Christopher Chedeau. Chaque numéro rassemble les projets, les retours d'expérience et les adoptions de
-React dans la communauté.
-
-| Numéro | Date | Sujets |
-| --- | --- | --- |
-| [Community Round-up #20](https://legacy.reactjs.org/blog/2014/07/28/community-roundup-20.html) | 28 juillet 2014 | Atom passe à React, performance, rechargement à chaud, internationalisation |
-| [Community Round-up #21](https://legacy.reactjs.org/blog/2014/08/03/community-roundup-21.html) | 3 août 2014 | React Router, performance, nouvelles bibliothèques |
-| [Community Round-up #22](https://legacy.reactjs.org/blog/2014/09/12/community-round-up-22.html) | 12 septembre 2014 | Adoption chez Yahoo, Mozilla, Airbnb et Reddit, architecture, performance |
-| [Community Round-up #23](https://legacy.reactjs.org/blog/2014/10/17/community-roundup-23.html) | 17 octobre 2014 | Implémentations de Flux, adoption chez Yahoo et Adobe |
-
-## Écrits
-
-Deux [articles sur LinkedIn](https://www.linkedin.com/in/louhusson/recent-activity/articles/) : les cas
-d'usage de l'IA dans l'assurance santé et prévoyance (juillet 2025), et une chronologie de l'emballement
-autour d'OpenClaw, Moltbook et ClawHub.
-
-## In English
-
-Product Manager at [FASST](https://fasst.io), working on B2B SaaS products and APIs in insurance, between
-product, engineering and enablement. Epitech graduate (2015). I co-founded Bress Healthcare right after
-school: Echoes, a pediatric tele-ultrasound platform with the NGO La Chaîne de l'Espoir, deployed in six
-countries with more than 450 teleconsultations in its first year.
-
-Since 2017 I have worked on complex products for startups, SaaS vendors and large accounts: Yper (DHL Express
-partnership, 97% successful last-mile deliveries), Netheos (KYC and e-signature), Enedis (Design Thinking
-for product innovation). I also build my own products, such as a school-programme storybook for children
-(Héros de la classe), a family finance-education wallet (Okodukai) and a civic-tech quiz on parliamentary
-open data (Politiquizz).
-
-In 2014 I also wrote four issues of the official React blog's Community Round-up (#20 to #23), alongside
-Christopher Chedeau.
-
-Find me on [LinkedIn](https://www.linkedin.com/in/louhusson/).
+</details>

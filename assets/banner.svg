@@ -1,26 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
-  <title id="t">Lou Husson, Product Manager</title>
-  <desc id="d">Bannière du profil GitHub de Lou Husson</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1220"/>
-      <stop offset="1" stop-color="#16243F"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5EEAD4"/>
-      <stop offset="1" stop-color="#60A5FA"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="280" fill="url(#bg)"/>
-  <rect width="1200" height="280" fill="url(#grid)"/>
-  <circle cx="1040" cy="60" r="190" fill="#60A5FA" fill-opacity="0.08"/>
-  <circle cx="1120" cy="250" r="130" fill="#5EEAD4" fill-opacity="0.07"/>
-
-  <rect x="80" y="74" width="56" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="80" y="142" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">Lou Husson</text>
-  <text x="80" y="188" fill="#C7D2E5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="500">Product Manager · SaaS B2B, APIs et IA</text>
-  <text x="80" y="228" fill="#8FA1BF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20">Produit, engineering et enablement · Montpellier, France</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 194" role="img" aria-labelledby="title desc">
+<title id="title">Lou Husson</title><desc id="desc">Technical Product Manager · SaaS B2B, API et agents IA</desc>
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#283444" stroke-width="1"/></pattern><linearGradient id="shade"><stop stop-color="#101721"/><stop offset="1" stop-color="#101721" stop-opacity="0"/></linearGradient></defs>
+<rect width="760" height="194" rx="14" fill="#101721"/>
+<rect x="440" y="1" width="305" height="192" fill="url(#grid)"/><rect x="440" y="1" width="305" height="192" fill="url(#shade)"/>
+<path d="M505 141h42v-15h30v-25h42V80h40V56h47" fill="none" stroke="#56DBBF" stroke-opacity=".65" stroke-width="2.5"/><circle cx="706" cy="56" r="5" fill="#56DBBF"/>
+<path d="M505 159h77v-15h30v-22h53v-20h41" fill="none" stroke="#8CB4FF" stroke-opacity=".40" stroke-width="2"/><circle cx="706" cy="102" r="3.5" fill="#8CB4FF"/>
+<text x="34" y="47" fill="#56DBBF" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">TECHNICAL PRODUCT MANAGER</text>
+<text x="32" y="113" fill="#F3F6FB" font-family="system-ui, sans-serif" font-size="61" font-weight="750">Lou Husson</text>
+<text x="36" y="153" fill="#BBC9D9" font-family="system-ui, sans-serif" font-size="20">SaaS B2B · API · Agents IA</text>
 </svg>
