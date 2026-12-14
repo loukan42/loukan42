@@ -33,7 +33,7 @@ décision produit côté dev, et je continue à construire mes propres produits.
 | 2017 à 2018 | Product Manager | You2You, devenu Yper | Partenariat avec DHL Express et offre last mile à 97 % de livraisons réussies. |
 | 2013 à 2017 | Fondateur | [Bress Healthcare](https://www.maddyness.com/2016/03/15/bress-healthcare-e-sante/) | Plateforme de télé-échographie pédiatrique Echoes avec La Chaîne de l'Espoir : 6 pays, plus de 450 téléconsultations la première année. |
 | 2014 à 2017 | Europe Manager | [while42](https://www.comite-officiel.org/while42.html) | Réseau français d'ingénieurs, French Tech Engineers Network. |
-| 2014 à 2015 | Rédacteur technique | [React](https://fr.react.dev/) | Rédaction de quatre « Community Round-up » du [blog officiel de React](#contributions-open-source) avec Christopher Chedeau. |
+| 2014 à 2015 | Rédacteur technique | [React](https://fr.react.dev/) | Rédaction « Community Round-up » sur le [blog officiel de React](#contributions-open-source) avec Christopher Chedeau. |
 
 Formation : [Epitech](https://www.epitech.eu/), European Institute of Technology, promotion 2015.
 
